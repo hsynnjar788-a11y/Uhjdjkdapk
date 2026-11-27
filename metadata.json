@@ -1,0 +1,6 @@
+{
+  "name": "الراوي المرعب - توجيه صوتي",
+  "description": "توليد وسرد قصة رعب بصوت رجل هادئ ومخيف وغامض مع مؤثرات وإخراج درامي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
